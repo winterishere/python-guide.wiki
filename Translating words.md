@@ -20,6 +20,7 @@ features 특징
 # G
 * Global state 전역 구문 
 * Global variable 전역 변수
+* guide 안내서
 
 # H
 
