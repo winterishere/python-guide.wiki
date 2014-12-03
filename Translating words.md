@@ -16,12 +16,12 @@ Best practice 우수 사례, 우수 사례
 # E
 
 # F
-features 특징
+* features 특징
 
 # G
 * Global state 전역 구문 
 * Global variable 전역 변수
-* guide 안내서
+* guide 안내서, 안내
 
 # H
 Handbook 안내서
