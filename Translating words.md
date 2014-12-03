@@ -24,7 +24,7 @@ Best practice 우수 사례, 우수 사례
 # G
 * Global state 전역 구문 
 * Global variable 전역 변수
-* guide 안내서, 안내
+* guide 안내서, 안내, 가이드
 
 # H
 Handbook 안내서
