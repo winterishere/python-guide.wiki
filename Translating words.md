@@ -11,6 +11,7 @@ Best practice 우수 사례, 우수 사례
 
 # C
 * Context 문맥
+* Contribution notes 공헌자를 위한 알림
 
 # D
 * deploying 배포
