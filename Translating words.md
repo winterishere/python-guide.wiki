@@ -6,6 +6,7 @@ Welcome to the python-guide wiki!
 # A
 
 # B
+Best practice 우수 사례, 우수 사례
 
 # C
 * Context 문맥
@@ -23,6 +24,7 @@ features 특징
 * guide 안내서
 
 # H
+Handbook 안내서
 
 # I
 import 불러오기 가져오기 임포트
@@ -41,6 +43,7 @@ import 불러오기 가져오기 임포트
 
 # P
 Product 제품
+Part 파트
 
 # Q
 
