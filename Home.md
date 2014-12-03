@@ -1,0 +1,48 @@
+Welcome to the python-guide wiki!
+
+다음은 <파이썬을 여행하는 히치하이커를 위한 가이드>의 번역을 위한 페이지입니다.
+번역어의 문제를 다룹니다.
+
+# A
+
+# B
+
+# C
+* Context 문맥
+
+# D
+
+# E
+
+# F
+features 특징
+
+# G
+* Global state 전역 구문 
+* Global variable 전역 변수
+
+# H
+
+# I
+import 불러오기 가져오기 임포트
+
+# J
+
+# K
+
+# L
+
+# M
+
+# N
+
+# O
+
+# P
+Product 제품
+
+# Q
+
+# R
+
+# 
