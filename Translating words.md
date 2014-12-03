@@ -4,6 +4,7 @@ Welcome to the python-guide wiki!
 번역어의 문제를 다룹니다.
 
 # A
+* Additional note 참고
 
 # B
 Best practice 우수 사례, 우수 사례
@@ -12,6 +13,7 @@ Best practice 우수 사례, 우수 사례
 * Context 문맥
 
 # D
+* deploying 배포
 
 # E
 
@@ -49,4 +51,5 @@ Part 파트
 
 # R
 
-# 
+# S
+* Shipping 진수하기
