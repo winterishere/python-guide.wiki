@@ -25,6 +25,7 @@ Welcome to the python-guide wiki!
 * directive 지시문
 
 # E
+* encapsulation 캡슐화
 
 # F
 * features 특징
