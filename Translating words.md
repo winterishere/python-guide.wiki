@@ -27,11 +27,13 @@ Welcome to the python-guide wiki!
 
 # E
 * encapsulation 캡슐화
+* equatation 등식
 
 # F
 * features 특징
 * Function 함수
 * first-class objects : first-class 객체
+* functional programming 함수형 프로그래밍
 
 # G
 * Global state 전역 구문 
@@ -44,6 +46,7 @@ Handbook 안내서
 # I
 * import 불러오기 가져오기 임포트
 * ImportError exception ImportError exception (그대로 사용)
+* instance 인스턴스
 
 # J
 
@@ -69,6 +72,7 @@ Handbook 안내서
 * programer 프로그래머
 * preprocessor 전처리장치
 * property 속성
+* process 프로세스
 
 # Q
 
