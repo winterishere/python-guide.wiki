@@ -24,8 +24,7 @@ Welcome to the python-guide wiki!
 
 # F
 * features 특징
-* Function Function (그대로 씀)
->  ex) Function and class definitions -> Fucntion과 클래스 정의
+* Function 함수
 
 # G
 * Global state 전역 구문 
