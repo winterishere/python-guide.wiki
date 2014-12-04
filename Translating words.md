@@ -57,6 +57,7 @@ Handbook 안내서
 * namespace 명칭 공간
 
 # O
+* Object-oriented programming 객체지향 프로그래밍
 
 # P
 * Part 파트
@@ -74,6 +75,7 @@ Handbook 안내서
 * statement 구문
 * style guide 스타일 가이드
 * Section 섹션
+* sub-packages 서브-패키지
 
 # T
 * third-party 서드파티
