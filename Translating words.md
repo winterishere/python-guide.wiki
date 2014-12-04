@@ -12,9 +12,10 @@ Welcome to the python-guide wiki!
 * Built-in module 내장 모듈
 
 # C
+* caller 호출자
+* class definitions 클래스 정의
 * Context 문맥
 * Contribution notes 공헌자를 위한 알림
-* class definitions 클래스 정의
 
 # D
 * deploying 배포
