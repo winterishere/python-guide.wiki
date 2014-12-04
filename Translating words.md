@@ -67,6 +67,7 @@ Handbook 안내서
 # Q
 
 # R
+* Readability 가독성
 
 # S
 * Shipping 진수하기
