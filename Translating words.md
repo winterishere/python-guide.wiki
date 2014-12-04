@@ -38,8 +38,10 @@ import 불러오기 가져오기 임포트
 # K
 
 # L
+* low-level 저수준
 
 # M
+* manipulation 처리
 
 # N
 
@@ -55,3 +57,4 @@ Part 파트
 
 # S
 * Shipping 진수하기
+* statement 구문
