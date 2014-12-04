@@ -78,6 +78,7 @@ Handbook 안내서
 
 # R
 * Readability 가독성
+* race condition 경합 상황
 
 # S
 * Shipping 진수하기
