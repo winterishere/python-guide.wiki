@@ -33,7 +33,8 @@ Welcome to the python-guide wiki!
 Handbook 안내서
 
 # I
-import 불러오기 가져오기 임포트
+* import 불러오기 가져오기 임포트
+* ImportError exception ImportError exception (그대로 사용)
 
 # J
 
