@@ -65,6 +65,7 @@ Handbook 안내서
 * Product 제품
 * programming 프로그래밍
 * preprocessor 전처리장치
+* property 속성
 
 # Q
 
