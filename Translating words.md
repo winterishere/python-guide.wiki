@@ -9,6 +9,8 @@ Welcome to the python-guide wiki!
 
 # B
 * Best practice 우수 사례, 우수 사례
+* **Best** 최고
+* **Better** 최악보다는 낫다
 * Built-in module 내장 모듈
 
 # C
@@ -20,6 +22,7 @@ Welcome to the python-guide wiki!
 # D
 * deploying 배포
 * directory 디렉토리
+* directive 지시문
 
 # E
 
@@ -51,12 +54,15 @@ Handbook 안내서
 * mechanism 구조
 
 # N
+* namespace 명칭 공간
 
 # O
 
 # P
-Product 제품
-Part 파트
+* Part 파트
+* Product 제품
+* programming 프로그래밍
+* preprocessor 전처리장치
 
 # Q
 
@@ -69,3 +75,6 @@ Part 파트
 
 # T
 * third-party 서드파티
+
+# V
+* **Very bad** 최악
