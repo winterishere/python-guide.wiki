@@ -14,6 +14,7 @@ Welcome to the python-guide wiki!
 # C
 * Context 문맥
 * Contribution notes 공헌자를 위한 알림
+* class definitions 클래스 정의
 
 # D
 * deploying 배포
@@ -23,6 +24,8 @@ Welcome to the python-guide wiki!
 
 # F
 * features 특징
+* Function Function (그대로 씀)
+ ex) Function and class definitions -> Fucntion과 클래스 정의
 
 # G
 * Global state 전역 구문 
