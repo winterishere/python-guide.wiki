@@ -17,6 +17,7 @@ Welcome to the python-guide wiki!
 
 # D
 * deploying 배포
+* directory 디렉토리
 
 # E
 
