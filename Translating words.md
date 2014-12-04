@@ -18,6 +18,7 @@ Welcome to the python-guide wiki!
 * class definitions 클래스 정의
 * Context 문맥
 * Contribution notes 공헌자를 위한 알림
+* Custom class 사용자 정의 클래스
 
 # D
 * deploying 배포
