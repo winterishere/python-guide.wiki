@@ -72,7 +72,7 @@ Handbook 안내서
 * Shipping 진수하기
 * statement 구문
 * style guide 스타일 가이드
-* Section 부분
+* Section 섹션
 
 # T
 * third-party 서드파티
