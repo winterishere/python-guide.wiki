@@ -8,7 +8,8 @@ Welcome to the python-guide wiki!
 * Abstract layer 추상 레이어
 
 # B
-Best practice 우수 사례, 우수 사례
+* Best practice 우수 사례, 우수 사례
+* Built-in module 내장 모듈
 
 # C
 * Context 문맥
