@@ -43,6 +43,7 @@ import 불러오기 가져오기 임포트
 
 # M
 * manipulation 처리
+* mechanism 구조
 
 # N
 
