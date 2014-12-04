@@ -65,6 +65,7 @@ Handbook 안내서
 * Part 파트
 * Product 제품
 * programming 프로그래밍
+* programer 프로그래머
 * preprocessor 전처리장치
 * property 속성
 
