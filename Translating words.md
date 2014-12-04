@@ -29,6 +29,7 @@ Welcome to the python-guide wiki!
 # F
 * features 특징
 * Function 함수
+* first-class objects : first-class 객체
 
 # G
 * Global state 전역 구문 
