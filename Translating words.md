@@ -21,10 +21,11 @@ Welcome to the python-guide wiki!
 * Custom class 사용자 정의 클래스
 
 # D
-* deploying 배포
+* Decorate 장식하다
+* Deploying 배포
 * Decorators 데코레이터
-* directory 디렉토리
-* directive 지시문
+* Directory 디렉토리
+* Directive 지시문
 
 # E
 * encapsulation 캡슐화
