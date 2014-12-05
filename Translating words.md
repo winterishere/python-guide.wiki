@@ -22,6 +22,7 @@ Welcome to the python-guide wiki!
 
 # D
 * deploying 배포
+* Decorators 데코레이터
 * directory 디렉토리
 * directive 지시문
 
@@ -67,6 +68,7 @@ Handbook 안내서
 
 # P
 * Part 파트
+* persistence layer 퍼시스턴스 레이어
 * Product 제품
 * programming 프로그래밍
 * programer 프로그래머
