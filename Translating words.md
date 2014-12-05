@@ -62,6 +62,7 @@ Handbook 안내서
 
 # L
 * list 리스트
+* list comprehensions list comprehensions
 * low-level 저수준
 
 # M
