@@ -25,6 +25,7 @@ Welcome to the python-guide wiki!
 
 # D
 * Decorate 장식하다
+* default values 디폴트값
 * Deploying 배포
 * Decorators 데코레이터
 * dictionary 딕셔너리
