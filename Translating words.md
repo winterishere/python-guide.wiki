@@ -52,6 +52,7 @@ Handbook 안내서
 # I
 * import 불러오기 가져오기 임포트
 * ImportError exception ImportError exception (그대로 사용)
+* imutable type 불변 타입
 * instance 인스턴스
 
 # J
@@ -65,6 +66,7 @@ Handbook 안내서
 * manipulation 처리
 * mechanism 구조
 * memoization 메모이제이션
+* mutable type 가변 타입
 
 # N
 * namespace 명칭 공간
