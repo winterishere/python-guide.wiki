@@ -89,6 +89,7 @@ Handbook 안내서
 * style guide 스타일 가이드
 * Section 섹션
 * sub-packages 서브-패키지
+* Syntax 문법
 
 # T
 * third-party 서드파티
