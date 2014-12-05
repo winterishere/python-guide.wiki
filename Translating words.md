@@ -26,6 +26,7 @@ Welcome to the python-guide wiki!
 * Decorate 장식하다
 * Deploying 배포
 * Decorators 데코레이터
+* dictionary 딕셔너리
 * Directory 디렉토리
 * Directive 지시문
 * Dynamic typing 동적 타입
@@ -60,6 +61,7 @@ Handbook 안내서
 # K
 
 # L
+* list 리스트
 * low-level 저수준
 
 # M
