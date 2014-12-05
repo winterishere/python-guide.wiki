@@ -4,9 +4,10 @@ Welcome to the python-guide wiki!
 번역어의 문제를 다룹니다.
 
 # A
+* Abstract layer 추상 레이어
 * Additional note 참고
 * assignments 대입문
-* Abstract layer 추상 레이어
+* argument 인자
 
 # B
 * Best practice 우수 사례, 우수 사례
