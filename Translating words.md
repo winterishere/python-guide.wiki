@@ -88,6 +88,7 @@ Handbook 안내서
 * property 속성
 * process 프로세스
 * Procedure 프로시저
+* Positional arguments 위치 매개 변수
 
 # Q
 
