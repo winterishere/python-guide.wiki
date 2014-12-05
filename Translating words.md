@@ -5,6 +5,7 @@ Welcome to the python-guide wiki!
 
 # A
 * Additional note 참고
+* assignments 대입문
 * Abstract layer 추상 레이어
 
 # B
