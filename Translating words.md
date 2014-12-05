@@ -27,6 +27,7 @@ Welcome to the python-guide wiki!
 * Decorators 데코레이터
 * Directory 디렉토리
 * Directive 지시문
+* Dynamic typing 동적 타입
 
 # E
 * encapsulation 캡슐화
