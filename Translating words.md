@@ -15,6 +15,7 @@ Welcome to the python-guide wiki!
 
 # C
 * caller 호출자
+* caching 캐싱
 * class definitions 클래스 정의
 * Context 문맥
 * Contribution notes 공헌자를 위한 알림
@@ -60,6 +61,7 @@ Handbook 안내서
 # M
 * manipulation 처리
 * mechanism 구조
+* memoization 메모이제이션
 
 # N
 * namespace 명칭 공간
