@@ -38,6 +38,7 @@ Welcome to the python-guide wiki!
 * Function 함수
 * first-class objects : first-class 객체
 * functional programming 함수형 프로그래밍
+ *Further Reading 더 알아보기
 
 # G
 * Global state 전역 구문 
