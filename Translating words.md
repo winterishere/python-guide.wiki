@@ -73,6 +73,7 @@ Handbook 안내서
 * preprocessor 전처리장치
 * property 속성
 * process 프로세스
+* Procedure 프로시저
 
 # Q
 
