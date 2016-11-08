@@ -62,7 +62,7 @@ Handbook 안내서
 # J
 
 # K
-* keyword arguments 키워드 변수
+* keyword arguments 키워드 인자
 
 # L
 * list 리스트
@@ -91,7 +91,7 @@ Handbook 안내서
 * property 속성
 * process 프로세스
 * Procedure 프로시저
-* Positional arguments 위치 매개 변수
+* Positional arguments 위치 인자
 
 # Q
 
