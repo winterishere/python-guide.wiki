@@ -53,7 +53,7 @@ Welcome to the python-guide wiki!
 Handbook 안내서
 
 # I
-* idiom 관용구
+* idiom 이디엄, 관용구
 * import 불러오기 가져오기 임포트
 * ImportError exception ImportError exception (그대로 사용)
 * imutable type 불변 타입
