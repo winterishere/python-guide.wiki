@@ -22,6 +22,7 @@ Welcome to the python-guide wiki!
 * Context 문맥
 * Contribution notes 공헌자를 위한 알림
 * Custom class 사용자 정의 클래스
+* coding convention 코딩 컨벤션
 
 # D
 * Decorate 장식하다
@@ -36,6 +37,7 @@ Welcome to the python-guide wiki!
 # E
 * encapsulation 캡슐화
 * equatation 등식
+* element 요소
 
 # F
 * features 특징
