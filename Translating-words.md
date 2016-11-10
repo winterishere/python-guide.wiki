@@ -78,7 +78,7 @@ Handbook 안내서
 * mutable type 가변 타입
 
 # N
-* namespace 명칭 공간
+* namespace 네임 스페이스
 
 # O
 * Object-oriented programming 객체지향 프로그래밍
@@ -101,6 +101,7 @@ Handbook 안내서
 # R
 * Readability 가독성
 * race condition 경합 상황
+* returning value 반환값
 
 # S
 * Shipping 진수하기
