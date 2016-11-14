@@ -37,7 +37,7 @@ Welcome to the python-guide wiki!
 # E
 * encapsulation 캡슐화
 * equatation 등식
-* element 요소
+* element 엘리먼트
 
 # F
 * features 특징
