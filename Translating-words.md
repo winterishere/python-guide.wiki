@@ -110,6 +110,7 @@ Handbook 안내서
 * Section 섹션
 * sub-packages 서브-패키지
 * Syntax 문법
+* swap 스왑
 
 # T
 * third-party 서드파티
