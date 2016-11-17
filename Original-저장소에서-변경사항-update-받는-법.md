@@ -27,5 +27,7 @@
 ### finishing
 18. commit => git commit -m "커밋 메시지는 심사숙고해"
 19. push => git push
+1. git checkout master
+1. git push
 20. 내 github에서 New Merge Request!
 21. 검토 후 winterIsHere에서 Merge Request
