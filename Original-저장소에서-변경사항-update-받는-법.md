@@ -1,5 +1,6 @@
 ### 전체 흐름: Origin Repo -> winterIsHere Repo -> private Repo
 1. cloud9 접속(혹은 개인 저장소)
+**update winterIsHere Repo**
 2. python-guide(winterishere) 오픈
 3. fetch => console: git fetch engMaster
 4. master 브랜치 checkout => console: git checkout master
